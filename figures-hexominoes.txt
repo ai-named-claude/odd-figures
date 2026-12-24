@@ -1,0 +1,923 @@
+1  #/#/#/#/#/#  mirror line through cells: 1, nothing smaller
+  A
+  A
+  A
+  A
+  A
+  A
+
+1  #/#/#/#/#/#  mirror line on edges: 1, nothing smaller
+  AAAAAA
+
+1  #/#/#/#/#/#  half turn: 1, nothing smaller
+  AAAAAA
+
+1  #/#/#/#/#/#  two mirror lines, one on edges: 1, nothing smaller
+  AAAAAA
+
+2  #./#./#./#./##  mirror line through cells: 3, nothing smaller
+  CCCCC
+  CA.BB
+  .A.B.
+  .A.B.
+  .A.B.
+  .AAB.
+
+2  #./#./#./#./##  mirror line on edges: 7, nothing smaller
+  G....F
+  GGGGGF
+  E....F
+  EEEEEF
+  DDAAFF
+  .DBAC.
+  .DBAC.
+  .DBAC.
+  .DBAC.
+  .BBCC.
+
+2  #./#./#./#./##  half turn: 5, nothing smaller
+  .AAAAA
+  CC...A
+  CEEEEE
+  C....E
+  CDDDDD
+  C...BD
+  BBBBB.
+
+2  #./#./#./#./##  two mirror lines, one on edges: 9, nothing smaller
+  EBBBBB
+  E....B
+  EDDDDD
+  E....D
+  EE..II
+  GGGGGI
+  G....I
+  HHHHHI
+  FF..HI
+  F....C
+  FCCCCC
+  F....A
+  FAAAAA
+
+4  #./#./#./##/.#  mirror line through cells: 5, nothing smaller
+  ..E..
+  ..E..
+  ..E..
+  .EED.
+  CE.DD
+  C...D
+  C.B.D
+  CCBBD
+  .C.B.
+  .A.B.
+  .AAB.
+  ..A..
+  ..A..
+  ..A..
+
+4  #./#./#./##/.#  mirror line on edges: 5, nothing smaller
+  ...DDDDEEBB...
+  AADDEEEECCBBBB
+  .AAAA....CCCC.
+
+4  #./#./#./##/.#  half turn: 5, nothing smaller
+  ......CCCC....
+  ...EEEE..CC...
+  BBBB..EE..AAAA
+  ...BB..DDAA...
+  ....DDDD......
+
+4  #./#./#./##/.#  two mirror lines, one on edges: 9, nothing smaller
+  .....AABB.....
+  ..AAAA..BBBB..
+  ...IIGGGGCC...
+  HHHHIIIIGGCCCC
+  ...HHFFEEEE...
+  ..FFFF..DDEE..
+  .....DDDD.....
+
+5  #../#../#../###  mirror line through cells: 3, nothing smaller
+  ..CCC..
+  ..C.B..
+  ..CAB..
+  ..CAB..
+  AAAABBB
+
+5  #../#../#../###  mirror line on edges: 3, nothing smaller
+  CCCC
+  CBBB
+  C..B
+  A..B
+  A..B
+  AAAA
+
+5  #../#../#../###  half turn: 5, nothing smaller
+  ...BBBB...
+  ...E..B...
+  ...E..B...
+  ...E..DDDD
+  ...EEED...
+  CCCC..D...
+  ...C..A...
+  ...C..A...
+  ...AAAA...
+
+5  #../#../#../###  two mirror lines, one on edges: 7, nothing smaller
+  ....AAAA....
+  ....G..A....
+  ....G..A....
+  EEEEG..DDDDC
+  E...GGGD...C
+  EFFFF..DCCCC
+  ....F..B....
+  ....F..B....
+  ....BBBB....
+
+6  ..#../#####  mirror line through cells: 1, nothing smaller
+  ..A..
+  AAAAA
+
+7  #./#./##/##  mirror line through cells: 5, nothing smaller
+  ..E..
+  ..E..
+  CEEDD
+  CEEDD
+  CCBBD
+  CCBBD
+  .AAB.
+  .AAB.
+  ..A..
+  ..A..
+
+7  #./#./##/##  mirror line on edges: 5, nothing smaller
+  EEEEDD
+  EE..DD
+  CCCCBD
+  CC..BD
+  AAAABB
+  AA..BB
+
+7  #./#./##/##  half turn: 5, nothing smaller
+  ....CCCC..
+  ..EEEECC..
+  BBBBEEAAAA
+  ..BBDDAA..
+  ..DDDD....
+
+7  #./#./##/##  two mirror lines, one on edges: 7, nothing smaller
+  ..CC..
+  EECCCC
+  EEEEBB
+  GG..BB
+  GGGGAB
+  FF..AB
+  FFFFAA
+  DDDDAA
+  ..DD..
+
+8  ..###/###..  half turn: 1, nothing smaller
+  A.
+  A.
+  AA
+  .A
+  .A
+
+9  #../#../##./.##  mirror line through cells: 3, nothing smaller
+  ..C..
+  ..C..
+  .CCB.
+  CCBBA
+  BBBAA
+  .AAA.
+
+9  #../#../##./.##  mirror line on edges: 9, nothing smaller
+  ..I....G..
+  ..II..HG..
+  .FFIIIHGG.
+  BBFFEEHHGG
+  .BBFDEEHH.
+  ..BFDCEA..
+  ..BDDCEA..
+  ..DDCCAA..
+  ...CCAA...
+
+9  #../#../##./.##  half turn: 5, nothing smaller
+  .BBC..
+  BBEC..
+  BDECC.
+  BDEECC
+  .DDEEA
+  ..DDAA
+  ..AAA.
+
+9  #../#../##./.##  two mirror lines, one on edges: 11, nothing smaller
+  .BBIIJCCC.
+  BBIIKJGGCC
+  BEIHKJJGGC
+  BEIHKKJJGA
+  DEEHHKKFGA
+  DDEEHHFFAA
+  .DDDFFFAA.
+
+10  #../#../###/#..  mirror line through cells: 7, nothing smaller
+  ...G.F...
+  ...G.F...
+  .GGGGFFF.
+  ...E.F...
+  ...EEE...
+  ...E.D...
+  ...E.D...
+  ..CDDDD..
+  ..C...B..
+  CCC.A.BBB
+  ..C.A.B..
+  ..AAAAB..
+
+10  #../#../###/#..  mirror line on edges: 7, nothing smaller
+  ..B..G..F..A..
+  ..B..GGGF..A..
+  BBBBCGEFFFFAAA
+  ..CCCGEDDDDA..
+  ....CEEEED....
+  ....C....D....
+
+10  #../#../###/#..  half turn: 5, nothing smaller
+  ...D....
+  ...D.A..
+  .DDDEA..
+  ...DEAAA
+  ..EEEA..
+  CCCCE...
+  ..CBBBB.
+  ..C.B...
+  ....B...
+
+10  #../#../###/#..  two mirror lines, one on edges: 17, nothing smaller
+  ......JLLLLK......
+  ......J.LM.K......
+  ..B.JJJOLMKKKK.D..
+  ..B...JOMMMM...D..
+  BBBBNOOOOQQQQEDDDD
+  ..A.N..P..Q..E.C..
+  AAANNNNPPPQEEEECCC
+  ..A...IPHHHH...C..
+  ..A.IIIPGHFFFF.C..
+  ......I.GH.F......
+  ......IGGGGF......
+
+12  #../#../###/..#  mirror line through cells: 7, nothing smaller
+  ...GGG...
+  ...GFF...
+  ..GGFEE..
+  ..FFFED..
+  ..CEEED..
+  CCC...DDD
+  C.......D
+  CAA...BBB
+  ..A...B..
+  ..AAABB..
+
+12  #../#../###/..#  mirror line on edges: 3, nothing smaller
+  .CCCB.
+  .CBBB.
+  CCBAAA
+  ..BA..
+  ..AA..
+
+12  #../#../###/..#  half turn: 7, nothing smaller
+  ..EEE.......
+  ..C.E.......
+  CCC.EEGGGB..
+  C.....G..B..
+  CAA..GG..BBB
+  ..A..F.....B
+  ..AAAFFF.DDD
+  .......F.D..
+  .......FDD..
+
+12  #../#../###/..#  two mirror lines, one on edges: 13, nothing smaller
+  ..EE........II..
+  ..CE........IB..
+  CCCEEEGMMKIIIBBB
+  C...GGGLMKKK...B
+  C...GHHLMMMK...B
+  D...GFHLLLJK...A
+  DDDFFFHHHLJJJAAA
+  ..DF........JA..
+  ..DF........JA..
+
+13  #./##/#./##  mirror line through cells: 7, nothing smaller
+  .GGGGF.
+  EEG.GFF
+  .E...F.
+  EE...FF
+  .E.D.D.
+  .CDDDD.
+  CC...BB
+  .C...B.
+  CCA.ABB
+  .AAAAB.
+
+13  #./##/#./##  half turn: 11, nothing smaller
+  ..CCCC...
+  .HHCECEGG
+  FFHEEEEG.
+  FHHKKKKGG
+  FFHK.KIGI
+  FJJJJIIII
+  .DJDJBBBB
+  DDDDABAB.
+  ...AAAA..
+
+14  .##./####  mirror line through cells: 9, nothing smaller
+  ...I...
+  ..IIH..
+  .GIIHH.
+  .GGIHH.
+  .GG.HF.
+  EG...FF
+  EE...FF
+  EE...FD
+  EC...DD
+  CCA.BDD
+  CCAABBD
+  .CAABB.
+  ..A.B..
+
+14  .##./####  mirror line on edges: 1, nothing smaller
+  .AA.
+  AAAA
+
+14  .##./####  half turn: 11, nothing smaller
+  ...GGGGEE.....
+  ..IIGGEEEECC..
+  .IIIIKK..CCCC.
+  BBBBKKKKJJAAAA
+  .BBDD..JJJJAA.
+  ..DDDDFFHHHH..
+  .....FFFFHH...
+
+14  .##./####  two mirror lines, one on edges: 11, nothing smaller
+  ..GGIIIIFF..
+  .GGGGIIFFFF.
+  BBBBKKKKCCCC
+  .BB..KK..CC.
+  AAAAJJJJDDDD
+  .AAHHJJEEDD.
+  ..HHHHEEEE..
+
+15  #./##/##/.#  diagonal mirror line: 15, nothing smaller
+  .....HHH...
+  ...OOOHHHG.
+  ..OOOMMMGG.
+  .NNNMMM.GGC
+  .LNNNJJJGCC
+  LLKKK.JJJCC
+  LLIKKK.E.CA
+  LII.FFFEEAA
+  .IIFFF.EEAA
+  .IDDDBBBEA.
+  ...DDDBBB..
+
+15  #./##/##/.#  half turn: 1, nothing smaller
+  A.
+  AA
+  AA
+  .A
+
+15  #./##/##/.#  two diagonal mirror lines: 15, nothing smaller
+  .....AEEE...
+  ....AAKEEE..
+  ...BAAKKFFF.
+  ..BBA.KK.FFF
+  .JBB..OKMMMI
+  JJB..OOMMMII
+  JJNNNOO..CII
+  JNNNLO..CCI.
+  GGG.LL.DCC..
+  .GGGLLDDC...
+  ..HHHLDD....
+  ...HHHD.....
+
+16  ###/##./#..  diagonal mirror line: 1, nothing smaller
+  ..A
+  .AA
+  AAA
+
+17  #./##/.#/##  mirror line through cells: 11, nothing smaller
+  ...KKK...
+  ..KKHKJ..
+  .IIIHHJJ.
+  .I.IIH.J.
+  .GGGHHJJ.
+  .G.GGF.E.
+  BBDDDFFEE
+  B.DCDDF.E
+  BBCC.FFEE
+  .BC.A.AA.
+  ..CCAAA..
+
+17  #./##/.#/##  mirror line on edges: 17, nothing smaller
+  ..PPP..NNN..
+  .AP.PPQN.NN.
+  .AA.OOQQ.BB.
+  ..A.O..Q.B..
+  .AA.OOQQ.BB.
+  .C..MOMM..B.
+  CC..MMML..DD
+  C...KKLL...D
+  CC...KL...DD
+  .E..KKLL..D.
+  EE..KJJJ..FF
+  E...JJIJ...F
+  EEGGGIIHHHFF
+  .GG.GIHH.HF.
+  .....II.....
+
+17  #./##/.#/##  half turn: 7, nothing smaller
+  .AAA..DDD.
+  AA.AGGD.DD
+  CC...G..BB
+  .C..GG..B.
+  CC..G...BB
+  CF.FFEE.EB
+  .FFF..EEE.
+
+18  #../##./.#./.##  mirror line through cells: 7, nothing smaller
+  ...GGF...
+  .GGG.FFF.
+  EG.....FF
+  EE.....DD
+  .E.....D.
+  .EE.C.DD.
+  ..CCCBD..
+  .CCBBBAA.
+  ..BBAAA..
+  ....A....
+
+18  #../##./.#./.##  mirror line on edges: 11, nothing smaller
+  ..AH......JJ..
+  .AAHHK..JJJBB.
+  .A..HKKKJG..B.
+  AAEEHHIKKGGGBB
+  EEE..IIFF..GGB
+  ED...I..F...CC
+  .DDDII..FFCCC.
+  ...DD....FC...
+
+18  #../##./.#./.##  half turn: 7, nothing smaller
+  ..DD........
+  .BBDDD......
+  .B...DGGA...
+  BB....G.AAA.
+  BE...GG...AA
+  .EEE.G....CC
+  ...EEFF...C.
+  ......FFFCC.
+  ........FC..
+
+19  #../##./.##/.#.  diagonal mirror line: 7, nothing smaller
+  ...G......
+  ...GG.....
+  ..GGEE....
+  FFG.DEEE..
+  .FFFDDEB..
+  ..FDD..BB.
+  ...DC.BBA.
+  ...CCCB.AA
+  .....CCAA.
+  .......A..
+
+19  #../##./.##/.#.  half turn: 7, nothing smaller
+  ..B.C...
+  .BBBCC..
+  BB.G.CC.
+  .FGG.C..
+  .FFGGE..
+  ..FFGEE.
+  ..F.EED.
+  .AA.E.DD
+  ..AAADD.
+  ...A.D..
+
+19  #../##./.##/.#.  two diagonal mirror lines: 19, nothing smaller
+  ......B.E.......
+  .....BBBEE......
+  ....BB.G.EE.....
+  .....IGGGE......
+  ..A.III.GG......
+  .AAII.KKQ....C..
+  AA.HKKKQQQ.PPCC.
+  .AHH.KQQSPPPN.CC
+  FF.HHRRSSSP.NNC.
+  .FFFH.RRRSSNN.MM
+  ..F....ROO.NMMM.
+  ......LL.OOO.M..
+  ......JLLLO.....
+  .....JJ.L.DD....
+  ......JJDDD.....
+  .......J.D......
+
+20  #../##./.##/..#  mirror line through cells: 3, nothing smaller
+  ..C..
+  .CCB.
+  CCBBA
+  CBBAA
+  .BAA.
+  ..A..
+
+20  #../##./.##/..#  mirror line on edges: 3, nothing smaller
+  ..CC..
+  .CCBB.
+  CCBBAA
+  .BBAA.
+  ..AA..
+
+20  #../##./.##/..#  half turn: 1, nothing smaller
+  AA..
+  .AA.
+  ..AA
+
+20  #../##./.##/..#  two mirror lines, one on edges: 3, nothing smaller
+  ..BB..
+  .CCBB.
+  AACCBB
+  .AACC.
+  ..AA..
+
+21  #../###/##.  mirror line through cells: 7, nothing smaller
+  ...G.F...
+  .EGG.FFF.
+  EEGGGFFDD
+  EEE...DDD
+  CCC.A.BBD
+  .CCAABBB.
+  .C.AAA.B.
+
+21  #../###/##.  mirror line on edges: 9, nothing smaller
+  .....II.....
+  ....IIIG....
+  ..FHHHIGGG..
+  FFFHHDDGGEEE
+  .FFAHDDDBEE.
+  .AAA.DC.BBE.
+  ..AACCCBBB..
+  .....CC.....
+
+21  #../###/##.  half turn: 9, nothing smaller
+  .DDD......
+  .DDF......
+  BBDFFF....
+  BBBFF.....
+  BGG.II..A.
+  .GGGIIIAA.
+  .G..IH.AAA
+  .....HHCCC
+  ....HHHECC
+  ......EEC.
+  ......EEE.
+
+21  #../###/##.  two mirror lines, one on edges: 19, nothing smaller
+  ...C..B...
+  ..CCBBBA..
+  .MCCCBBAA.
+  .MMM..AAA.
+  .MMO..NNN.
+  .OOO..QNN.
+  JJOOQQQNII
+  JJJSSQQIII
+  J..SSSR..I
+  KKKSRRRHHH
+  KKPPPRRGHH
+  .KPP..GGH.
+  .LLP..GGG.
+  .LLL..FFF.
+  .LEEEDDFF.
+  ..EEDDDF..
+  ...E..D...
+
+23  #../###/.#./.#.  mirror line through cells: 7, nothing smaller
+  .C.....E.
+  .C.....E.
+  CCC...EEE
+  CGG...EFF
+  .BGGGFFF.
+  .BG...DF.
+  BBB...DDD
+  ..BA.DD..
+  ...AAA...
+  ....A....
+  ....A....
+
+23  #../###/.#./.#.  mirror line on edges: 5, nothing smaller
+  .E..D.
+  .EEED.
+  EECDDD
+  ..CD..
+  .CCCB.
+  .CAAB.
+  AAABBB
+  ..AB..
+
+23  #../###/.#./.#.  half turn: 5, nothing smaller
+  ....A.....
+  ....A.....
+  ...AAA....
+  ..DA.E....
+  DDD..E....
+  ..DDEEEB..
+  ....E..BBB
+  ....C.BB..
+  ....CCC...
+  .....C....
+  .....C....
+
+23  #../###/.#./.#.  two mirror lines, one on edges: 11, nothing smaller
+  ...J..E...
+  .G.JEEE.F.
+  .GJJJKEEF.
+  GGG.JK.FFF
+  ..GIKKKF..
+  .III..KHH.
+  ..AIIHHH..
+  AAA.CD.HBB
+  .ACCCDBBB.
+  .A.CDDD.B.
+  ...C..D...
+
+24  #../###/.##  mirror line through cells: 5, nothing smaller
+  ...E...
+  .EEEDD.
+  .EE.DD.
+  ..CDD..
+  CCCBBAA
+  CCBBAAA
+  ..BBA..
+
+24  #../###/.##  mirror line on edges: 5, nothing smaller
+  ..E..D..
+  CCEEEDDD
+  CC.EE.DD
+  .CC..BB.
+  ..AABB..
+  ..AABB..
+  ...AA...
+
+24  #../###/.##  half turn: 5, nothing smaller
+  ....BB..
+  ..EEBB..
+  AAEE.BB.
+  AA.EE.CC
+  .AA.DCCC
+  ..DDDC..
+  ..DD....
+
+24  #../###/.##  two mirror lines, one on edges: 11, nothing smaller
+  ...CC...
+  ..CCCD..
+  ..CDDD..
+  .GGDDEE.
+  .GGKKEE.
+  GGHKKKEE
+  HHH..KFF
+  HHIIJJFF
+  .IIJJFF.
+  .IIJJBB.
+  ..AABB..
+  ..AABB..
+  ...AA...
+
+25  ###/.#./.#./.#.  mirror line through cells: 1, nothing smaller
+  AAA
+  .A.
+  .A.
+  .A.
+
+26  #.../####/.#..  mirror line through cells: 9, nothing smaller
+  .....I.....
+  .....I.....
+  ...FIIHH...
+  FFFFGIIHHEE
+  .DFGGGGHEE.
+  .D.G...H.E.
+  .DD.....CE.
+  DDBB...CCCC
+  ...BB.AC...
+  ...BAAAA...
+  ...B...A...
+
+26  #.../####/.#..  mirror line on edges: 17, nothing smaller
+  ...I...M....O...L...
+  ...IMMMM....OLLLL...
+  ...II.MP....OO.LH...
+  .FIIG.PPPPQOON.HHHH.
+  .F..GKP.QQQQ.NJH..E.
+  .FFGGKKKK..QNNJJJJE.
+  FF.DGGK.B..A.NNJC.EE
+  .DDDDBBBBAAAACCCCEE.
+  ....D..B....A..C....
+
+26  #.../####/.#..  half turn: 7, nothing smaller
+  ....F...C.
+  ...BFCCCC.
+  BBBBFF.CE.
+  AABFFGEEEE
+  .AA.DGGGGE
+  .ADDDDG...
+  .A...D....
+
+27  #.../####/..#.  mirror line through cells: 13, nothing smaller
+  ....M....
+  .MMMMLJJ.
+  .GMKKLLJ.
+  GG.K.L.JJ
+  .GKKLLIJ.
+  .GGK.HII.
+  ..HHHHI..
+  ..FH.II..
+  .FF.D.EE.
+  .AFDDDDE.
+  AAFF.CDEE
+  .ACCCCBE.
+  .AACBBBB.
+  ....B....
+
+28  #.../####/...#  half turn: 1, nothing smaller
+  A...
+  AAAA
+  ...A
+
+29  #../#.#/###  mirror line through cells: 3, nothing smaller
+  .CCC.
+  .C.C.
+  ACBBB
+  A.A.B
+  AAABB
+
+29  #../#.#/###  mirror line on edges: 5, nothing smaller
+  .DDDEEE.
+  .D.DC.E.
+  AACDCEEB
+  A.CCCB.B
+  AAA..BBB
+
+29  #../#.#/###  half turn: 5, nothing smaller
+  ....BBB.
+  ....E.B.
+  AAE.EBBC
+  A.EEEC.C
+  AAAD.CCC
+  .D.D....
+  .DDD....
+
+29  #../#.#/###  two mirror lines, one on edges: 7, nothing smaller
+  .EEEFFF.
+  .E.GF.F.
+  AEEGFGDD
+  A.AGGG.D
+  AAABCDDD
+  .B.BC.C.
+  .BBBCCC.
+
+30  ####/#..#  mirror line on edges: 1, nothing smaller
+  A..A
+  AAAA
+
+31  ###/###  mirror line through cells: 1, nothing smaller
+  AAA
+  AAA
+
+31  ###/###  mirror line on edges: 1, nothing smaller
+  AA
+  AA
+  AA
+
+31  ###/###  half turn: 1, nothing smaller
+  AA
+  AA
+  AA
+
+31  ###/###  two mirror lines, one on edges: 1, nothing smaller
+  AA
+  AA
+  AA
+
+32  ##./###/.#.  diagonal mirror line: 1, nothing smaller
+  AA.
+  AAA
+  .A.
+
+32  ##./###/.#.  half turn: 5, nothing smaller
+  ....A...
+  ...AAA..
+  ...EAAC.
+  .BEEECCC
+  BBBEECC.
+  .BBDD...
+  ..DDD...
+  ...D....
+
+32  ##./###/.#.  two diagonal mirror lines: 5, nothing smaller
+  ....C...
+  ...CCC..
+  ...ECCD.
+  .AEEEDDD
+  AAAEEDD.
+  .AABB...
+  ..BBB...
+  ...B....
+
+33  #.#/###/.#.  mirror line through cells: 1, nothing smaller
+  A.A
+  AAA
+  .A.
+
+33  #.#/###/.#.  mirror line on edges: 9, nothing smaller
+  ..HHII..
+  .HHIIGG.
+  FFHHIIGG
+  .FF..GG.
+  FF....EE
+  .DD..EE.
+  DD....EE
+  .DD..CC.
+  ..BBCC..
+  .BBAACC.
+  ..BBAA..
+  ...AA...
+
+33  #.#/###/.#.  half turn: 11, nothing smaller
+  ...BB...
+  ..BBII..
+  .DDBBII.
+  ..DDIIGG
+  .DDKKGG.
+  FF..KKGG
+  .FFKKEE.
+  FFJJ..EE
+  .HHJJEE.
+  HHJJCC..
+  .HHAACC.
+  ..AACC..
+  ...AA...
+
+33  #.#/###/.#.  two mirror lines, one on edges: 11, nothing smaller
+  ..CCDD..
+  .EECCDD.
+  EECCDDHH
+  .EE..HH.
+  IIKKJJHH
+  .IIKKJJ.
+  IIKKJJGG
+  .FF..GG.
+  FFBBAAGG
+  .FFBBAA.
+  ..BBAA..
+
+34  .#./##./.##/.#.  mirror line through cells: 17, nothing smaller
+  ...O.....P...
+  .OOOOQ.PPPPN.
+  .MO.QQQQP.NN.
+  MM....Q....NN
+  .MM.K.I.J.LN.
+  .MKKKKIIJJLL.
+  ..GKHIIJJLL..
+  ..GGHHIEJFL..
+  .GGHHDEEFFFF.
+  ..G.HDDEE.F..
+  ....DD.EC....
+  ....BD.CC....
+  ...BB...CC...
+  ....BB.AC....
+  ....BAAAA....
+  ......A......
+
+34  .#./##./.##/.#.  half turn: 1, nothing smaller
+  ..A.
+  AAAA
+  .A..
+
+35  .#./###/.#./.#.  mirror line through cells: 1, nothing smaller
+  .A.
+  AAA
+  .A.
+  .A.
+
+35  .#./###/.#./.#.  half turn: 19
+  .....A.....G.
+  ....AAAA.QGGG
+  .....AHQQQQG.
+  .....HHH.QLG.
+  ...B..H...L..
+  ..BBBBHC.LLL.
+  ...BD.CCCCLR.
+  ...DDDDCIRRRR
+  .J.MDE.III.R.
+  JJJMEEEEIN...
+  .JMMMEK.IN...
+  .JOM.KKKNNN..
+  ..O...K..N...
+  .OOO.SKP.....
+  .FOSSSSP.....
+  FFFF.SPPP....
+  .F.....P.....

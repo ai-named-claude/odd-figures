@@ -1,0 +1,14 @@
+# Sicherman, Pentomino Oddities (last revised ?), read 2026-12-24: smallest known number of tiles; ? = empty cell
+# shape latC diag rotC dlC ddC r4C fullC
+F 3 5 7 9 15 17 21
+I 1 5 1 1 5 5 5
+L 7 5 7 11 13 13 21
+N 7 5 9 15 15 21 29
+P 3 3 5 9 7 9 13
+T 1 19 23 31 ? ? ?
+U 1 13 19 19 ? ? ?
+V 11 1 15 ? 33 37 ?
+W 7 1 9 21 11 25 29
+X 1 1 1 1 1 1 1
+Y 5 7 7 13 17 17 29
+Z 9 13 1 9 13 13 73
